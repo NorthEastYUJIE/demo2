@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F8F8"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/txt_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LinearLayout Lab"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell_00"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="A1"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_01"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="A2"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_02"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="A3"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_03"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="A4"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell_10"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="B1"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_11"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="B2"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_12"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="B3"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_13"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="B4"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell_20"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="C1"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_21"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="C2"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_22"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="C3"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_23"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="C4"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell_30"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="D1"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_31"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="D2"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_32"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="D3"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+
+            <Button
+                android:id="@+id/cell_33"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:text="D4"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:textSize="16sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
